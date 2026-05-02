@@ -35,56 +35,55 @@ public class DataInitializer implements CommandLineRunner {
         // ============================================================
         //  10 Authors
         // ============================================================
-        Author a1  = authorRepository.save(new Author("George Orwell",
-                "British",
-                "Eric Arthur Blair, known by pen name George Orwell, was an English novelist, " +
-                "essayist, journalist and critic. His work is characterised by lucid prose, " +
-                "awareness of social injustice, opposition to totalitarianism."));
+       Author a1 = authorRepository.save(new Author("R.K. Narayan",
+        "Indian",
+        "One of India’s most celebrated English-language novelists, best known for creating " +
+        "the fictional town of Malgudi. His works portray simple everyday life with humor and insight."));
 
-        Author a2  = authorRepository.save(new Author("J.K. Rowling",
-                "British",
-                "Best known for the Harry Potter series, which has sold over 500 million copies " +
-                "worldwide and been translated into 80 languages."));
+Author a2 = authorRepository.save(new Author("Jane Austen",
+        "British",
+        "English novelist known for her sharp social commentary and romantic fiction. " +
+        "Her famous works include Pride and Prejudice and Sense and Sensibility."));
 
-        Author a3  = authorRepository.save(new Author("Haruki Murakami",
-                "Japanese",
-                "Contemporary Japanese author known for surrealist fiction blending Japanese " +
-                "culture with Western influences. His works explore loneliness and identity."));
+Author a3 = authorRepository.save(new Author("Paulo Coelho",
+        "Brazilian",
+        "Internationally acclaimed author best known for The Alchemist, a philosophical novel " +
+        "about following one’s dreams and destiny."));
 
-        Author a4  = authorRepository.save(new Author("Gabriel García Márquez",
-                "Colombian",
-                "Nobel Prize-winning author and pioneer of magical realism in Latin American " +
-                "literature. Best known for One Hundred Years of Solitude."));
+Author a4 = authorRepository.save(new Author("Chetan Bhagat",
+        "Indian",
+        "Popular contemporary Indian author known for youth-oriented novels such as Five Point Someone " +
+        "and 2 States, which inspired successful Bollywood films."));
 
-        Author a5  = authorRepository.save(new Author("Toni Morrison",
-                "American",
-                "Nobel Prize-winning author known for exploring the African-American experience " +
-                "through powerful narratives. Her novel Beloved won the Pulitzer Prize."));
+Author a5 = authorRepository.save(new Author("Leo Tolstoy",
+        "Russian",
+        "Legendary Russian novelist and philosopher best known for War and Peace and Anna Karenina. " +
+        "His works explore morality, history, and human emotions."));
 
-        Author a6  = authorRepository.save(new Author("Fyodor Dostoevsky",
-                "Russian",
-                "19th-century Russian novelist renowned for psychological depth and exploration " +
-                "of the human condition. Works include Crime and Punishment and The Brothers Karamazov."));
+Author a6 = authorRepository.save(new Author("Agatha Christie",
+        "British",
+        "World-famous mystery writer often called the Queen of Crime. She created iconic detectives " +
+        "Hercule Poirot and Miss Marple."));
 
-        Author a7  = authorRepository.save(new Author("Chimamanda Ngozi Adichie",
-                "Nigerian",
-                "Award-winning author whose works explore race, gender, and identity in both " +
-                "Nigeria and the West. Her TED talk 'We Should All Be Feminists' reached millions."));
+Author a7 = authorRepository.save(new Author("Arundhati Roy",
+        "Indian",
+        "Booker Prize-winning Indian author and activist known for The God of Small Things and " +
+        "her political and environmental essays."));
 
-        Author a8  = authorRepository.save(new Author("Kazuo Ishiguro",
-                "British-Japanese",
-                "Nobel Prize-winning author known for restrained prose and themes of memory " +
-                "and regret. The Remains of the Day won the Booker Prize."));
+Author a8 = authorRepository.save(new Author("Dan Brown",
+        "American",
+        "Thriller novelist best known for The Da Vinci Code and Angels & Demons, combining history, " +
+        "mystery, and conspiracy themes."));
 
-        Author a9  = authorRepository.save(new Author("Isabel Allende",
-                "Chilean",
-                "Renowned Latin American author known for blending history and magical realism " +
-                "in sweeping family sagas. The House of the Spirits is her most celebrated work."));
+Author a9 = authorRepository.save(new Author("Khaled Hosseini",
+        "Afghan-American",
+        "Author of bestselling novels such as The Kite Runner and A Thousand Splendid Suns, " +
+        "focusing on family, war, and resilience in Afghanistan."));
 
-        Author a10 = authorRepository.save(new Author("Ursula K. Le Guin",
-                "American",
-                "Influential science fiction and fantasy author celebrated for imaginative " +
-                "world-building and social commentary. A central figure of 20th-century speculative fiction."));
+Author a10 = authorRepository.save(new Author("J.R.R. Tolkien",
+        "British",
+        "English writer and scholar regarded as the father of modern fantasy literature. " +
+        "Best known for The Hobbit and The Lord of the Rings trilogy."));
 
         // ============================================================
         //  10 Books  (one per author)
